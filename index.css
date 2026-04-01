@@ -1,0 +1,46 @@
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: radial-gradient(circle at top, #3a001f, #120012);
+    font-family: Arial, sans-serif;
+    color: white;
+}
+
+.card {
+    width: 400px;
+    padding: 40px;
+    border-radius: 20px;
+    background: rgba(20, 0, 20, 0.85);
+    text-align: center;
+    box-shadow: 0 0 40px rgba(255, 0, 120, 0.4);
+
+    /* ISSO AQUI ORGANIZA UM EMBAIXO DO OUTRO */
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input {
+    padding: 14px;
+    border-radius: 10px;
+    border: none;
+    background: #1b001b;
+    color: white;
+    border: 1px solid #ff0077;
+}
+
+button {
+    padding: 14px;
+    border-radius: 10px;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+    background: linear-gradient(90deg, #ff004c, #8a00ff);
+    color: white;
+}
+
+#resultado {
+    margin-top: 10px;
+}
